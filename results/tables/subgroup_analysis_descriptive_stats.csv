@@ -1,0 +1,12 @@
+﻿Dataset,Phân nhóm,Nhóm phụ,n,Số dương (P),Số âm (N),TP,TN,FP,FN,Tỷ lệ dương (%),Recall,Specificity,Precision,F1-Score,ROC-AUC,Cảnh báo cỡ mẫu tổng,Cảnh báo Recall,Cảnh báo Specificity,Cảnh báo cỡ mẫu
+Dataset1_EarlyStage,Giới tính,Nam (Male),61,25,36,23,26,10,2,41.0,0.92,0.7222,0.697,0.7931,0.9267,Đủ tổng (n>=40),Kém tin cậy (P=25<30),Ổn định theo quy ước (N>=30),Cẩn trọng: Recall kém tin cậy (P=25<30)
+Dataset1_EarlyStage,Giới tính,Nữ (Female),43,39,4,39,0,4,0,90.7,1.0,0.0,0.907,0.9512,0.891,Đủ tổng (n>=40),Ổn định theo quy ước (P>=30),Kém tin cậy (N=4<30),Cẩn trọng: Spec kém tin cậy (N=4<30)
+Dataset1_EarlyStage,Nhóm tuổi,< 40 tuổi,38,17,21,17,17,4,0,44.7,1.0,0.8095,0.8095,0.8947,0.9664,Nhỏ (n<40),Kém tin cậy (P=17<30),Kém tin cậy (N=21<30),"Cẩn trọng: n=38<40, Recall kém tin cậy (P=17<30), Spec kém tin cậy (N=21<30)"
+Dataset1_EarlyStage,Nhóm tuổi,40–55 tuổi,36,24,12,22,3,9,2,66.7,0.9167,0.25,0.7097,0.8,0.8576,Nhỏ (n<40),Kém tin cậy (P=24<30),Kém tin cậy (N=12<30),"Cẩn trọng: n=36<40, Recall kém tin cậy (P=24<30), Spec kém tin cậy (N=12<30)"
+Dataset1_EarlyStage,Nhóm tuổi,> 55 tuổi,30,23,7,23,6,1,0,76.7,1.0,0.8571,0.9583,0.9787,0.9876,Nhỏ (n<40),Kém tin cậy (P=23<30),Kém tin cậy (N=7<30),"Cẩn trọng: n=30<40, Recall kém tin cậy (P=23<30), Spec kém tin cậy (N=7<30)"
+Dataset2_CDC,Giới tính,Nam (Sex=1),6484,3362,3122,2994,1732,1390,368,51.9,0.8905,0.5548,0.6829,0.773,0.8119,Đủ tổng (n>=40),Ổn định theo quy ước (P>=30),Ổn định theo quy ước (N>=30),Đủ mẫu theo quy ước nhóm
+Dataset2_CDC,Giới tính,Nữ (Sex=0),7656,3708,3948,3288,2503,1445,420,48.4,0.8867,0.634,0.6947,0.7791,0.8473,Đủ tổng (n>=40),Ổn định theo quy ước (P>=30),Ổn định theo quy ước (N>=30),Đủ mẫu theo quy ước nhóm
+Dataset2_CDC,Nhóm tuổi,18–44 tuổi (1–5),2095,437,1658,267,1493,165,170,20.9,0.611,0.9005,0.6181,0.6145,0.8686,Đủ tổng (n>=40),Ổn định theo quy ước (P>=30),Ổn định theo quy ước (N>=30),Đủ mẫu theo quy ước nhóm
+Dataset2_CDC,Nhóm tuổi,45–59 tuổi (6–8),3954,1799,2155,1501,1453,702,298,45.5,0.8344,0.6742,0.6813,0.7501,0.8316,Đủ tổng (n>=40),Ổn định theo quy ước (P>=30),Ổn định theo quy ước (N>=30),Đủ mẫu theo quy ước nhóm
+Dataset2_CDC,Nhóm tuổi,60–74 tuổi (9–11),5956,3507,2449,3264,1039,1410,243,58.9,0.9307,0.4243,0.6983,0.7979,0.7965,Đủ tổng (n>=40),Ổn định theo quy ước (P>=30),Ổn định theo quy ước (N>=30),Đủ mẫu theo quy ước nhóm
+Dataset2_CDC,Nhóm tuổi,≥ 75 tuổi (12–13),2135,1327,808,1250,250,558,77,62.2,0.942,0.3094,0.6914,0.7974,0.7587,Đủ tổng (n>=40),Ổn định theo quy ước (P>=30),Ổn định theo quy ước (N>=30),Đủ mẫu theo quy ước nhóm

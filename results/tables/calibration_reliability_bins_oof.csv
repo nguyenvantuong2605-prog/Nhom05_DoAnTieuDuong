@@ -1,0 +1,61 @@
+﻿Dataset,Tên bộ dữ liệu,Phương pháp hiệu chỉnh,Bin,Bin_Range,Bin_Count,Bin_Weight,Mean_Predicted_Prob,Fraction_of_Positives,Abs_Gap,ECE_Contribution
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),1,"[0.0, 0.1)",116,0.2788,0.0447,0.0431,0.0016,0.00046
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),2,"[0.1, 0.2)",18,0.0433,0.1218,0.2222,0.1004,0.00435
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),3,"[0.2, 0.3)",15,0.0361,0.2528,0.0667,0.1861,0.00671
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),4,"[0.3, 0.4)",3,0.0072,0.3144,0.6667,0.3523,0.00254
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),5,"[0.4, 0.5)",14,0.0337,0.4635,0.3571,0.1063,0.00358
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),6,"[0.5, 0.6)",12,0.0288,0.5413,1.0,0.4587,0.01323
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),7,"[0.6, 0.7)",19,0.0457,0.672,0.6842,0.0122,0.00056
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),8,"[0.7, 0.8)",16,0.0385,0.7367,0.8125,0.0758,0.00291
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),9,"[0.8, 0.9)",19,0.0457,0.8667,0.9474,0.0807,0.00369
+Dataset1_EarlyStage,Early Stage UCI,Raw (Uncalibrated),10,"[0.9, 1.0]",184,0.4423,0.9801,0.9946,0.0145,0.0064
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),1,"[0.0, 0.1)",50,0.1202,0.0818,0.14,0.0582,0.007
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),2,"[0.1, 0.2)",83,0.1995,0.1333,0.0241,0.1092,0.02178
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),3,"[0.2, 0.3)",11,0.0264,0.2481,0.1818,0.0663,0.00175
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),4,"[0.3, 0.4)",5,0.012,0.3313,0.2,0.1313,0.00158
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),5,"[0.4, 0.5)",11,0.0264,0.4562,0.2727,0.1834,0.00485
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),6,"[0.5, 0.6)",10,0.024,0.5514,0.6,0.0486,0.00117
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),7,"[0.6, 0.7)",18,0.0433,0.6606,1.0,0.3394,0.01469
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),8,"[0.7, 0.8)",18,0.0433,0.7479,0.8333,0.0855,0.0037
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),9,"[0.8, 0.9)",20,0.0481,0.8579,0.65,0.2079,0.01
+Dataset1_EarlyStage,Early Stage UCI,Platt Scaling (Sigmoid),10,"[0.9, 1.0]",190,0.4567,0.9609,0.9947,0.0338,0.01546
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,1,"[0.0, 0.1)",91,0.2188,0.0446,0.0769,0.0323,0.00706
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,2,"[0.1, 0.2)",40,0.0962,0.1655,0.0,0.1655,0.01592
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,3,"[0.2, 0.3)",10,0.024,0.2559,0.1,0.1559,0.00375
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,4,"[0.3, 0.4)",5,0.012,0.377,0.4,0.023,0.00028
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,5,"[0.4, 0.5)",5,0.012,0.4574,0.2,0.2574,0.00309
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,6,"[0.5, 0.6)",12,0.0288,0.5487,0.9167,0.3679,0.01061
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,7,"[0.6, 0.7)",22,0.0529,0.6429,0.8182,0.1753,0.00927
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,8,"[0.7, 0.8)",23,0.0553,0.742,0.8261,0.0841,0.00465
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,9,"[0.8, 0.9)",22,0.0529,0.8426,0.5909,0.2517,0.01331
+Dataset1_EarlyStage,Early Stage UCI,Isotonic Regression,10,"[0.9, 1.0]",186,0.4471,0.9944,0.9892,0.0052,0.00231
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),1,"[0.0, 0.1)",7505,0.1327,0.0525,0.0388,0.0137,0.00182
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),2,"[0.1, 0.2)",5110,0.0904,0.1464,0.1411,0.0053,0.00048
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),3,"[0.2, 0.3)",4381,0.0775,0.2495,0.2465,0.003,0.00023
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),4,"[0.3, 0.4)",4122,0.0729,0.3508,0.3537,0.0029,0.00021
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),5,"[0.4, 0.5)",4712,0.0833,0.4511,0.4614,0.0103,0.00086
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),6,"[0.5, 0.6)",5308,0.0939,0.5506,0.5582,0.0076,0.00072
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),7,"[0.6, 0.7)",6727,0.119,0.6526,0.6511,0.0015,0.00018
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),8,"[0.7, 0.8)",8339,0.1475,0.7513,0.7549,0.0036,0.00053
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),9,"[0.8, 0.9)",8552,0.1512,0.8472,0.8506,0.0034,0.00051
+Dataset2_CDC,CDC BRFSS 2015,Raw (Uncalibrated),10,"[0.9, 1.0]",1796,0.0318,0.9154,0.9131,0.0023,7e-05
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),1,"[0.0, 0.1)",6569,0.1162,0.0838,0.0341,0.0497,0.00577
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),2,"[0.1, 0.2)",7935,0.1403,0.1415,0.1546,0.0131,0.00184
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),3,"[0.2, 0.3)",4392,0.0777,0.247,0.2883,0.0412,0.0032
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),4,"[0.3, 0.4)",3679,0.0651,0.3501,0.3939,0.0437,0.00285
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),5,"[0.4, 0.5)",3834,0.0678,0.4509,0.4812,0.0303,0.00206
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),6,"[0.5, 0.6)",4131,0.073,0.5509,0.565,0.0141,0.00103
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),7,"[0.6, 0.7)",5379,0.0951,0.6525,0.6282,0.0243,0.00231
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),8,"[0.7, 0.8)",8433,0.1491,0.7538,0.7328,0.021,0.00313
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),9,"[0.8, 0.9)",12123,0.2144,0.849,0.8497,0.0008,0.00016
+Dataset2_CDC,CDC BRFSS 2015,Platt Scaling (Sigmoid),10,"[0.9, 1.0]",77,0.0014,0.9019,0.9221,0.0202,3e-05
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,1,"[0.0, 0.1)",7999,0.1414,0.0435,0.0443,0.0008,0.00011
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,2,"[0.1, 0.2)",4613,0.0816,0.1456,0.1452,0.0003,3e-05
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,3,"[0.2, 0.3)",4609,0.0815,0.2507,0.2452,0.0055,0.00045
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,4,"[0.3, 0.4)",3649,0.0645,0.3503,0.3571,0.0067,0.00043
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,5,"[0.4, 0.5)",4148,0.0733,0.4535,0.4571,0.0036,0.00026
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,6,"[0.5, 0.6)",6332,0.112,0.5499,0.5518,0.0019,0.00022
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,7,"[0.6, 0.7)",6350,0.1123,0.6516,0.6488,0.0028,0.00031
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,8,"[0.7, 0.8)",8537,0.151,0.7526,0.751,0.0016,0.00025
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,9,"[0.8, 0.9)",8163,0.1443,0.8476,0.8496,0.002,0.00029
+Dataset2_CDC,CDC BRFSS 2015,Isotonic Regression,10,"[0.9, 1.0]",2152,0.0381,0.9211,0.9122,0.0089,0.00034

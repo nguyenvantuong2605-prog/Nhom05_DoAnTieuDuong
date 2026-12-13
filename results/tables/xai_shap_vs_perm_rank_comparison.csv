@@ -1,0 +1,38 @@
+﻿Dataset,Tên bộ dữ liệu,Original_Feature,Transformed_Feature,Label_VI,Mean_Abs_SHAP,SHAP_Direction_Corr,Direction_Note,Perm_AUC_Mean,Perm_AUC_Std,Native_Importance (%),SHAP_Rank,Perm_Rank,Rank_Diff (Perm-SHAP),Perm_Note
+Dataset1_EarlyStage,Early Stage UCI,Polyuria,cat__Polyuria_Yes,Tiểu nhiều (Polyuria),1.7184,0.984,Tăng điểm nguy cơ (+),0.138,0.0338,33.67,1,1,0,Dương
+Dataset1_EarlyStage,Early Stage UCI,Polydipsia,cat__Polydipsia_Yes,Khát nước nhiều (Polydipsia),1.1583,0.991,Tăng điểm nguy cơ (+),0.0647,0.0197,24.85,2,2,0,Dương
+Dataset1_EarlyStage,Early Stage UCI,Gender,cat__Gender_Male,"Giới tính (Nam=1, Nữ=0)",0.8817,-0.906,Giảm điểm nguy cơ (-),0.0579,0.0157,7.4,3,3,0,Dương
+Dataset1_EarlyStage,Early Stage UCI,Itching,cat__Itching_Yes,Ngứa da kéo dài,0.4578,-0.952,Giảm điểm nguy cơ (-),0.012,0.0057,2.3,4,4,0,Dương
+Dataset1_EarlyStage,Early Stage UCI,Irritability,cat__Irritability_Yes,Dễ cáu gắt,0.4418,0.905,Tăng điểm nguy cơ (+),0.0104,0.0062,5.73,5,5,0,Dương
+Dataset1_EarlyStage,Early Stage UCI,Age,num__Age,Tuổi (Age),0.3917,-0.577,Giảm điểm nguy cơ (-),-0.0051,0.0043,1.83,6,16,10,Âm (nhiễu / dư thừa khi xáo trộn)
+Dataset1_EarlyStage,Early Stage UCI,sudden weight loss,cat__sudden weight loss_Yes,Sụt cân đột ngột,0.2142,0.863,Tăng điểm nguy cơ (+),0.0038,0.0032,8.51,7,7,0,Dương
+Dataset1_EarlyStage,Early Stage UCI,Alopecia,cat__Alopecia_Yes,Rụng tóc nhiều (Alopecia),0.1652,0.167,Tăng điểm nguy cơ (+),0.0001,0.0035,3.13,8,13,5,Dương
+Dataset1_EarlyStage,Early Stage UCI,muscle stiffness,cat__muscle stiffness_Yes,Cứng cơ (Muscle stiffness),0.155,-0.96,Giảm điểm nguy cơ (-),0.0016,0.0023,0.85,9,9,0,Dương
+Dataset1_EarlyStage,Early Stage UCI,partial paresis,cat__partial paresis_Yes,Yếu cơ / liệt nhẹ một phần,0.1536,0.914,Tăng điểm nguy cơ (+),-0.0004,0.0042,2.5,10,14,4,Âm (nhiễu / dư thừa khi xáo trộn)
+Dataset1_EarlyStage,Early Stage UCI,weakness,cat__weakness_Yes,"Mệt mỏi, suy nhược",0.0945,0.917,Tăng điểm nguy cơ (+),0.0048,0.0017,0.89,11,6,-5,Dương
+Dataset1_EarlyStage,Early Stage UCI,delayed healing,cat__delayed healing_Yes,Vết thương lâu lành,0.0725,-0.763,Giảm điểm nguy cơ (-),0.0005,0.0018,3.48,12,11,-1,Dương
+Dataset1_EarlyStage,Early Stage UCI,Genital thrush,cat__Genital thrush_Yes,Nhiễm nấm sinh dục,0.0676,0.963,Tăng điểm nguy cơ (+),0.0023,0.0014,1.63,13,8,-5,Dương
+Dataset1_EarlyStage,Early Stage UCI,Obesity,cat__Obesity_Yes,Béo phì (Obesity),0.0448,0.973,Tăng điểm nguy cơ (+),-0.0018,0.001,0.99,14,15,1,Âm (nhiễu / dư thừa khi xáo trộn)
+Dataset1_EarlyStage,Early Stage UCI,visual blurring,cat__visual blurring_Yes,"Mờ mắt, giảm thị lực",0.0433,0.956,Tăng điểm nguy cơ (+),0.0014,0.0005,0.85,15,10,-5,Dương
+Dataset1_EarlyStage,Early Stage UCI,Polyphagia,cat__Polyphagia_Yes,"Ăn nhiều, mau đói (Polyphagia)",0.0132,0.871,Tăng điểm nguy cơ (+),0.0002,0.0003,1.4,16,12,-4,Dương
+Dataset2_CDC,CDC BRFSS 2015,GenHlth,num__GenHlth,Sức khỏe tổng quát (1: Xuất sắc -> 5: Kém),0.5774,0.953,Tăng điểm nguy cơ (+),0.0544,0.0018,16.39,1,1,0,Dương
+Dataset2_CDC,CDC BRFSS 2015,HighBP,bin__HighBP,Tăng huyết áp (HighBP),0.4275,0.993,Tăng điểm nguy cơ (+),0.0164,0.001,49.82,2,4,2,Dương
+Dataset2_CDC,CDC BRFSS 2015,BMI,num__BMI,Chỉ số BMI,0.4062,0.9,Tăng điểm nguy cơ (+),0.0367,0.0019,4.22,3,2,-1,Dương
+Dataset2_CDC,CDC BRFSS 2015,Age,num__Age,Nhóm tuổi CDC (1: 18-24 -> 13: >=80),0.3359,0.929,Tăng điểm nguy cơ (+),0.0262,0.0012,4.07,4,3,-1,Dương
+Dataset2_CDC,CDC BRFSS 2015,HighChol,bin__HighChol,Mỡ máu cao (HighChol),0.2723,0.982,Tăng điểm nguy cơ (+),0.0112,0.0009,6.45,5,5,0,Dương
+Dataset2_CDC,CDC BRFSS 2015,Income,num__Income,Mức thu nhập Mỹ 2015 (1 -> 8),0.118,-0.937,Giảm điểm nguy cơ (-),0.0034,0.0004,1.34,6,6,0,Dương
+Dataset2_CDC,CDC BRFSS 2015,Sex,bin__Sex,"Giới tính (Nam=1, Nữ=0)",0.1023,0.918,Tăng điểm nguy cơ (+),0.0025,0.0003,1.39,7,9,2,Dương
+Dataset2_CDC,CDC BRFSS 2015,HeartDiseaseorAttack,bin__HeartDiseaseorAttack,Bệnh tim mạch / nhồi máu cơ tim,0.0744,0.963,Tăng điểm nguy cơ (+),0.0022,0.0004,2.17,8,10,2,Dương
+Dataset2_CDC,CDC BRFSS 2015,DiffWalk,bin__DiffWalk,Khó khăn đi bộ / leo cầu thang,0.0742,0.979,Tăng điểm nguy cơ (+),0.0014,0.0003,4.32,9,11,2,Dương
+Dataset2_CDC,CDC BRFSS 2015,HvyAlcoholConsump,bin__HvyAlcoholConsump,Uống rượu bia nặng*,0.0486,-0.972,Giảm điểm nguy cơ (-),0.0029,0.0005,2.16,10,8,-2,Dương
+Dataset2_CDC,CDC BRFSS 2015,CholCheck,bin__CholCheck,Đã kiểm tra cholesterol 5 năm qua*,0.0485,0.988,Tăng điểm nguy cơ (+),0.0031,0.0004,2.98,11,7,-4,Dương
+Dataset2_CDC,CDC BRFSS 2015,MentHlth,num__MentHlth,Số ngày tinh thần kém (30 ngày),0.043,-0.678,Giảm điểm nguy cơ (-),0.0002,0.0001,0.53,12,14,2,Dương
+Dataset2_CDC,CDC BRFSS 2015,Education,num__Education,Trình độ học vấn (1 -> 6),0.0244,-0.852,Giảm điểm nguy cơ (-),0.0005,0.0001,0.59,13,12,-1,Dương
+Dataset2_CDC,CDC BRFSS 2015,Stroke,bin__Stroke,Tiền sử đột quỵ,0.0193,0.969,Tăng điểm nguy cơ (+),0.0004,0.0001,0.77,14,13,-1,Dương
+Dataset2_CDC,CDC BRFSS 2015,PhysHlth,num__PhysHlth,Số ngày thể chất kém (30 ngày),0.016,-0.324,Giảm điểm nguy cơ (-),0.0001,0.0001,0.58,15,15,0,Dương
+Dataset2_CDC,CDC BRFSS 2015,Fruits,bin__Fruits,Ăn trái cây >=1 lần/ngày,0.0111,-0.824,Giảm điểm nguy cơ (-),0.0001,0.0,0.37,16,15,-1,Std = 0 qua 15 lần xáo trộn
+Dataset2_CDC,CDC BRFSS 2015,Veggies,bin__Veggies,Ăn rau xanh >=1 lần/ngày,0.0091,-0.957,Giảm điểm nguy cơ (-),0.0001,0.0,0.4,17,15,-2,Std = 0 qua 15 lần xáo trộn
+Dataset2_CDC,CDC BRFSS 2015,PhysActivity,bin__PhysActivity,Vận động thể chất ngoài công việc,0.0078,-0.825,Giảm điểm nguy cơ (-),0.0001,0.0,0.45,18,15,-3,Std = 0 qua 15 lần xáo trộn
+Dataset2_CDC,CDC BRFSS 2015,Smoker,bin__Smoker,Từng hút >=100 điếu thuốc,0.0073,-0.379,Giảm điểm nguy cơ (-),0.0001,0.0001,0.42,19,15,-4,Dương
+Dataset2_CDC,CDC BRFSS 2015,AnyHealthcare,bin__AnyHealthcare,Có bảo hiểm / chăm sóc y tế*,0.0029,0.606,Tăng điểm nguy cơ (+),0.0,0.0,0.32,20,21,1,Bằng 0 (không ảnh hưởng AUC)
+Dataset2_CDC,CDC BRFSS 2015,NoDocbcCost,bin__NoDocbcCost,Từng bỏ khám vì chi phí*,0.0019,-0.632,Giảm điểm nguy cơ (-),0.0001,0.0,0.24,21,15,-6,Std = 0 qua 15 lần xáo trộn

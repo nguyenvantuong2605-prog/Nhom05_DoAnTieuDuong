@@ -1,0 +1,38 @@
+﻿Dataset,Index,Transformed_Feature,Original_Feature,Label_VI,Encoding_Rule
+Dataset1_EarlyStage,0,num__Age,Age,Tuổi (Age),StandardScaler(Age) — biến số liên tục
+Dataset1_EarlyStage,1,cat__Gender_Male,Gender,"Giới tính (Nam=1, Nữ=0)","OHE(drop='first'): Male=1, Female=0"
+Dataset1_EarlyStage,2,cat__Polyuria_Yes,Polyuria,Tiểu nhiều (Polyuria),"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,3,cat__Polydipsia_Yes,Polydipsia,Khát nước nhiều (Polydipsia),"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,4,cat__sudden weight loss_Yes,sudden weight loss,Sụt cân đột ngột,"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,5,cat__weakness_Yes,weakness,"Mệt mỏi, suy nhược","OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,6,cat__Polyphagia_Yes,Polyphagia,"Ăn nhiều, mau đói (Polyphagia)","OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,7,cat__Genital thrush_Yes,Genital thrush,Nhiễm nấm sinh dục,"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,8,cat__visual blurring_Yes,visual blurring,"Mờ mắt, giảm thị lực","OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,9,cat__Itching_Yes,Itching,Ngứa da kéo dài,"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,10,cat__Irritability_Yes,Irritability,Dễ cáu gắt,"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,11,cat__delayed healing_Yes,delayed healing,Vết thương lâu lành,"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,12,cat__partial paresis_Yes,partial paresis,Yếu cơ / liệt nhẹ một phần,"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,13,cat__muscle stiffness_Yes,muscle stiffness,Cứng cơ (Muscle stiffness),"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,14,cat__Alopecia_Yes,Alopecia,Rụng tóc nhiều (Alopecia),"OHE(drop='first'): Yes=1, No=0"
+Dataset1_EarlyStage,15,cat__Obesity_Yes,Obesity,Béo phì (Obesity),"OHE(drop='first'): Yes=1, No=0"
+Dataset2_CDC,0,num__BMI,BMI,Chỉ số BMI,StandardScaler (biến số/thứ bậc)
+Dataset2_CDC,1,num__GenHlth,GenHlth,Sức khỏe tổng quát (1: Xuất sắc -> 5: Kém),StandardScaler (biến số/thứ bậc)
+Dataset2_CDC,2,num__MentHlth,MentHlth,Số ngày tinh thần kém (30 ngày),StandardScaler (biến số/thứ bậc)
+Dataset2_CDC,3,num__PhysHlth,PhysHlth,Số ngày thể chất kém (30 ngày),StandardScaler (biến số/thứ bậc)
+Dataset2_CDC,4,num__Age,Age,Nhóm tuổi CDC (1: 18-24 -> 13: >=80),StandardScaler (biến số/thứ bậc)
+Dataset2_CDC,5,num__Education,Education,Trình độ học vấn (1 -> 6),StandardScaler (biến số/thứ bậc)
+Dataset2_CDC,6,num__Income,Income,Mức thu nhập Mỹ 2015 (1 -> 8),StandardScaler (biến số/thứ bậc)
+Dataset2_CDC,7,bin__HighBP,HighBP,Tăng huyết áp (HighBP),Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,8,bin__HighChol,HighChol,Mỡ máu cao (HighChol),Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,9,bin__CholCheck,CholCheck,Đã kiểm tra cholesterol 5 năm qua*,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,10,bin__Smoker,Smoker,Từng hút >=100 điếu thuốc,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,11,bin__Stroke,Stroke,Tiền sử đột quỵ,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,12,bin__HeartDiseaseorAttack,HeartDiseaseorAttack,Bệnh tim mạch / nhồi máu cơ tim,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,13,bin__PhysActivity,PhysActivity,Vận động thể chất ngoài công việc,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,14,bin__Fruits,Fruits,Ăn trái cây >=1 lần/ngày,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,15,bin__Veggies,Veggies,Ăn rau xanh >=1 lần/ngày,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,16,bin__HvyAlcoholConsump,HvyAlcoholConsump,Uống rượu bia nặng*,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,17,bin__AnyHealthcare,AnyHealthcare,Có bảo hiểm / chăm sóc y tế*,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,18,bin__NoDocbcCost,NoDocbcCost,Từng bỏ khám vì chi phí*,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,19,bin__DiffWalk,DiffWalk,Khó khăn đi bộ / leo cầu thang,Giữ nguyên nhị phân 0/1 (không scale)
+Dataset2_CDC,20,bin__Sex,Sex,"Giới tính (Nam=1, Nữ=0)",Giữ nguyên nhị phân 0/1 (không scale)

@@ -1,0 +1,41 @@
+﻿Dataset,Tên bộ dữ liệu,Level,Outer_Fold,Inner_Fold,n_train,n_val,n_groups_train,n_groups_val,n_pos_train,n_neg_train,n_pos_val,n_neg_val,group_overlap,x_overlap,outer_val_disjoint,oof_count_min,oof_count_max,oof_missing,oof_invalid,meta_matrix_shape,label_aligned
+Dataset1_EarlyStage,Early Stage UCI,Inner,1,1,221,111,108,54,136,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,1,2,222,110,109,53,136,86,68,42,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,1,3,221,111,107,55,136,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Outer,1,0,332,84,162,40,204,128,52,32,0,0,True,1,1,0,0,"(332, 3)",True
+Dataset1_EarlyStage,Early Stage UCI,Inner,2,1,222,111,107,53,137,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,2,2,222,111,106,54,137,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,2,3,222,111,107,53,136,86,69,42,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Outer,2,0,333,83,160,42,205,128,51,32,0,0,True,1,1,0,0,"(333, 3)",True
+Dataset1_EarlyStage,Early Stage UCI,Inner,3,1,222,111,107,53,137,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,3,2,222,111,106,54,137,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,3,3,222,111,107,53,136,86,69,42,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Outer,3,0,333,83,160,42,205,128,51,32,0,0,True,1,1,0,0,"(333, 3)",True
+Dataset1_EarlyStage,Early Stage UCI,Inner,4,1,222,111,109,54,136,86,69,42,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,4,2,222,111,109,54,137,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,4,3,222,111,108,55,137,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Outer,4,0,333,83,163,39,205,128,51,32,0,0,True,1,1,0,0,"(333, 3)",True
+Dataset1_EarlyStage,Early Stage UCI,Inner,5,1,222,111,108,55,137,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,5,2,222,111,109,54,137,85,68,43,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Inner,5,3,222,111,109,54,136,86,69,42,0,0,True,-,-,-,-,-,True
+Dataset1_EarlyStage,Early Stage UCI,Outer,5,0,333,83,163,39,205,128,51,32,0,0,True,1,1,0,0,"(333, 3)",True
+Dataset2_CDC,CDC BRFSS 2015,Inner,1,1,30160,15080,29264,14654,15080,15080,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,1,2,30160,15080,29281,14637,15080,15080,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,1,3,30160,15080,29291,14627,15080,15080,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Outer,1,0,45240,11312,43918,10992,22620,22620,5656,5656,0,0,True,1,1,0,0,"(45240, 3)",True
+Dataset2_CDC,CDC BRFSS 2015,Inner,2,1,30160,15082,29281,14647,15080,15080,7541,7541,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,2,2,30162,15080,29285,14643,15081,15081,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,2,3,30162,15080,29290,14638,15081,15081,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Outer,2,0,45242,11310,43928,10982,22621,22621,5655,5655,0,0,True,1,1,0,0,"(45242, 3)",True
+Dataset2_CDC,CDC BRFSS 2015,Inner,3,1,30160,15082,29291,14643,15080,15080,7541,7541,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,3,2,30162,15080,29287,14647,15081,15081,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,3,3,30162,15080,29290,14644,15081,15081,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Outer,3,0,45242,11310,43934,10976,22621,22621,5655,5655,0,0,True,1,1,0,0,"(45242, 3)",True
+Dataset2_CDC,CDC BRFSS 2015,Inner,4,1,30160,15082,29277,14658,15080,15080,7541,7541,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,4,2,30162,15080,29297,14638,15081,15081,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,4,3,30162,15080,29296,14639,15081,15081,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Outer,4,0,45242,11310,43935,10975,22621,22621,5655,5655,0,0,True,1,1,0,0,"(45242, 3)",True
+Dataset2_CDC,CDC BRFSS 2015,Inner,5,1,30160,15082,29271,14654,15080,15080,7541,7541,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,5,2,30162,15080,29298,14627,15081,15081,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Inner,5,3,30162,15080,29281,14644,15081,15081,7540,7540,0,0,True,-,-,-,-,-,True
+Dataset2_CDC,CDC BRFSS 2015,Outer,5,0,45242,11310,43925,10985,22621,22621,5655,5655,0,0,True,1,1,0,0,"(45242, 3)",True

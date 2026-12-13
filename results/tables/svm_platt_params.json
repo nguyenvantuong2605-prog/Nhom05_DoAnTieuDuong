@@ -1,0 +1,231 @@
+{
+  "Dataset1_EarlyStage": {
+    "dataset": "Dataset1_EarlyStage",
+    "label": "Early Stage UCI",
+    "saved_model_file": "early_stage_all_models.joblib",
+    "sklearn_method": "sigmoid",
+    "sklearn_ensemble": "auto",
+    "n_calibrators": 3,
+    "formula": "P(y=1 | s_k) = 1 / (1 + exp(a_k * s_k + b_k)); P_final = (1/3) * sum_{k=1..3} P(y=1 | s_k)",
+    "sign_note": "Trong scikit-learn (_SigmoidCalibration), a_k < 0 nên khi Decision Score s_k tăng thì P(y=1 | s_k) tăng.",
+    "folds": [
+      {
+        "fold": 1,
+        "calibrator_type": "_SigmoidCalibration",
+        "a": -1.448852,
+        "b": 0.38295,
+        "n_iter": 7,
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 3000,
+        "loss": "squared_hinge",
+        "penalty": "l2",
+        "dual": "auto"
+      },
+      {
+        "fold": 2,
+        "calibrator_type": "_SigmoidCalibration",
+        "a": -1.079345,
+        "b": -0.410214,
+        "n_iter": 9,
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 3000,
+        "loss": "squared_hinge",
+        "penalty": "l2",
+        "dual": "auto"
+      },
+      {
+        "fold": 3,
+        "calibrator_type": "_SigmoidCalibration",
+        "a": -1.811964,
+        "b": 0.339816,
+        "n_iter": 7,
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 3000,
+        "loss": "squared_hinge",
+        "penalty": "l2",
+        "dual": "auto"
+      }
+    ],
+    "oof_metrics_c1": {
+      "OOF_Brier_Prob": 0.0812,
+      "OOF_ECE_10bin_Prob": 0.0535,
+      "OOF_ROC_AUC_Prob": 0.9541,
+      "OOF_ROC_AUC_RawDecisionScore": 0.9537,
+      "RawDecisionScore_Min": -2.8174,
+      "RawDecisionScore_Max": 5.5853,
+      "RawDecisionScore_Mean": 1.1365
+    },
+    "worked_train_example": {
+      "train_pos_index": 70,
+      "original_df_index": 70,
+      "actual_label": 1,
+      "features": {
+        "Age": 28,
+        "Gender": "Female",
+        "Polyuria": "No",
+        "Polydipsia": "No",
+        "sudden weight loss": "No",
+        "weakness": "No",
+        "Polyphagia": "No",
+        "Genital thrush": "No",
+        "visual blurring": "Yes",
+        "Itching": "No",
+        "Irritability": "No",
+        "delayed healing": "No",
+        "partial paresis": "Yes",
+        "muscle stiffness": "Yes",
+        "Alopecia": "No",
+        "Obesity": "No"
+      },
+      "fold_trace": [
+        {
+          "fold": 1,
+          "decision_score_s": 0.6477,
+          "a": -1.448852,
+          "b": 0.38295,
+          "a_s_plus_b": -0.5554,
+          "sigmoid_prob": 0.6354
+        },
+        {
+          "fold": 2,
+          "decision_score_s": -0.0141,
+          "a": -1.079345,
+          "b": -0.410214,
+          "a_s_plus_b": -0.395,
+          "sigmoid_prob": 0.5975
+        },
+        {
+          "fold": 3,
+          "decision_score_s": 1.3561,
+          "a": -1.811964,
+          "b": 0.339816,
+          "a_s_plus_b": -2.1174,
+          "sigmoid_prob": 0.8926
+        }
+      ],
+      "mean_prob": 0.7085,
+      "sklearn_predict_proba": 0.7085,
+      "predicted_label_at_0.50": 1
+    }
+  },
+  "Dataset2_CDC": {
+    "dataset": "Dataset2_CDC",
+    "label": "CDC BRFSS 2015",
+    "saved_model_file": "cdc_all_models.joblib",
+    "sklearn_method": "sigmoid",
+    "sklearn_ensemble": "auto",
+    "n_calibrators": 3,
+    "formula": "P(y=1 | s_k) = 1 / (1 + exp(a_k * s_k + b_k)); P_final = (1/3) * sum_{k=1..3} P(y=1 | s_k)",
+    "sign_note": "Trong scikit-learn (_SigmoidCalibration), a_k < 0 nên khi Decision Score s_k tăng thì P(y=1 | s_k) tăng.",
+    "folds": [
+      {
+        "fold": 1,
+        "calibrator_type": "_SigmoidCalibration",
+        "a": -2.593046,
+        "b": 0.015954,
+        "n_iter": 6,
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 3000,
+        "loss": "squared_hinge",
+        "penalty": "l2",
+        "dual": "auto"
+      },
+      {
+        "fold": 2,
+        "calibrator_type": "_SigmoidCalibration",
+        "a": -2.658332,
+        "b": 0.042269,
+        "n_iter": 6,
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 3000,
+        "loss": "squared_hinge",
+        "penalty": "l2",
+        "dual": "auto"
+      },
+      {
+        "fold": 3,
+        "calibrator_type": "_SigmoidCalibration",
+        "a": -2.63459,
+        "b": 0.0122,
+        "n_iter": 5,
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 3000,
+        "loss": "squared_hinge",
+        "penalty": "l2",
+        "dual": "auto"
+      }
+    ],
+    "oof_metrics_c1": {
+      "OOF_Brier_Prob": 0.1702,
+      "OOF_ECE_10bin_Prob": 0.0236,
+      "OOF_ROC_AUC_Prob": 0.8241,
+      "OOF_ROC_AUC_RawDecisionScore": 0.8241,
+      "RawDecisionScore_Min": -2.1224,
+      "RawDecisionScore_Max": 2.5231,
+      "RawDecisionScore_Mean": -0.006
+    },
+    "worked_train_example": {
+      "train_pos_index": 41110,
+      "original_df_index": 41110,
+      "actual_label": 1,
+      "features": {
+        "BMI": 31,
+        "GenHlth": 3,
+        "MentHlth": 0,
+        "PhysHlth": 0,
+        "Age": 10,
+        "Education": 4,
+        "Income": 7,
+        "HighBP": 1,
+        "HighChol": 1,
+        "CholCheck": 1,
+        "Smoker": 1,
+        "Stroke": 0,
+        "HeartDiseaseorAttack": 0,
+        "PhysActivity": 0,
+        "Fruits": 1,
+        "Veggies": 1,
+        "HvyAlcoholConsump": 0,
+        "AnyHealthcare": 1,
+        "NoDocbcCost": 0,
+        "DiffWalk": 0,
+        "Sex": 0
+      },
+      "fold_trace": [
+        {
+          "fold": 1,
+          "decision_score_s": 0.3422,
+          "a": -2.593046,
+          "b": 0.015954,
+          "a_s_plus_b": -0.8715,
+          "sigmoid_prob": 0.7051
+        },
+        {
+          "fold": 2,
+          "decision_score_s": 0.3111,
+          "a": -2.658332,
+          "b": 0.042269,
+          "a_s_plus_b": -0.7848,
+          "sigmoid_prob": 0.6867
+        },
+        {
+          "fold": 3,
+          "decision_score_s": 0.3412,
+          "a": -2.63459,
+          "b": 0.0122,
+          "a_s_plus_b": -0.8868,
+          "sigmoid_prob": 0.7082
+        }
+      ],
+      "mean_prob": 0.7,
+      "sklearn_predict_proba": 0.7,
+      "predicted_label_at_0.50": 1
+    }
+  }
+}

@@ -1,0 +1,5 @@
+﻿Dataset,Giai đoạn,Tổng số bản ghi,Số đặc trưng,Ô thiếu,Dòng sai miền,Cột nguyên bị lưu float64,Trùng toàn bộ (X+y),Trùng đặc trưng (X),Nhóm X duy nhất,Nhóm xung đột nhãn (số dòng),Ngoại lai BMI>60,Tỷ lệ nhãn 1 (%),Chồng lặp X Train/Test
+Early Stage UCI,Trước xử lý (Raw CSV),520,16,0,0,0,269,269,251,0 (0),0,61.54,Chưa chia
+Early Stage UCI,Sau xử lý (Clean + Group Split 80/20),520,16,0,0,0,269,269,251,0 (0),0,61.54,"0 (0,00%)"
+CDC BRFSS 2015,Trước xử lý (Raw CSV),70692,21,0,0,22,1635,2043,68649,408 (1001),260,50.0,Chưa chia
+CDC BRFSS 2015,"Sau xử lý (Int64 + Toàn bộ 70,692 mẫu + Group Split 80/20)",70692,21,0,0,0,1635,2043,68649,408 (1001),Giữ trung thực (gốc 260),50.0,"0 (0,00% | Dùng 100% 70,692 bản ghi gốc)"

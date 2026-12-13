@@ -1,0 +1,21 @@
+﻿Dataset,Tên bộ dữ liệu,Bin,Mean_Predicted_Prob,Fraction_of_Positives,Abs_Gap
+Dataset1_EarlyStage,Early Stage UCI,1,0.068,0.0909,0.0229
+Dataset1_EarlyStage,Early Stage UCI,2,0.1401,0.0746,0.0654
+Dataset1_EarlyStage,Early Stage UCI,3,0.2605,0.0968,0.1638
+Dataset1_EarlyStage,Early Stage UCI,4,0.3393,0.2222,0.117
+Dataset1_EarlyStage,Early Stage UCI,5,0.4563,0.5,0.0437
+Dataset1_EarlyStage,Early Stage UCI,6,0.5577,0.6111,0.0534
+Dataset1_EarlyStage,Early Stage UCI,7,0.6367,0.6154,0.0213
+Dataset1_EarlyStage,Early Stage UCI,8,0.7535,1.0,0.2465
+Dataset1_EarlyStage,Early Stage UCI,9,0.85,0.8889,0.0389
+Dataset1_EarlyStage,Early Stage UCI,10,0.9732,0.9939,0.0207
+Dataset2_CDC,CDC BRFSS 2015,1,0.0611,0.0278,0.0333
+Dataset2_CDC,CDC BRFSS 2015,2,0.1473,0.1269,0.0204
+Dataset2_CDC,CDC BRFSS 2015,3,0.2494,0.2439,0.0055
+Dataset2_CDC,CDC BRFSS 2015,4,0.3498,0.3839,0.0341
+Dataset2_CDC,CDC BRFSS 2015,5,0.4504,0.4872,0.0367
+Dataset2_CDC,CDC BRFSS 2015,6,0.5514,0.5768,0.0254
+Dataset2_CDC,CDC BRFSS 2015,7,0.6513,0.6784,0.0271
+Dataset2_CDC,CDC BRFSS 2015,8,0.7505,0.7516,0.0011
+Dataset2_CDC,CDC BRFSS 2015,9,0.8492,0.8265,0.0227
+Dataset2_CDC,CDC BRFSS 2015,10,0.9328,0.8866,0.0462

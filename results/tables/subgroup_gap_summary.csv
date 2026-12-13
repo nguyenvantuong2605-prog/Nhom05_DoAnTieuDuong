@@ -1,0 +1,5 @@
+﻿Dataset,Tên bộ dữ liệu,Phân nhóm,Recall_Gap_Max_Min,Recall_Range,Spec_Gap_Max_Min,Spec_Range,Lưu ý
+Dataset1_EarlyStage,Early Stage UCI,Giới tính,0.08,Nam (Male) -> Nữ (Female),0.7222,Nữ (Female) -> Nam (Male),Chỉ là chênh lệch điểm mô tả; không kết luận công bằng/thiên lệch nếu chưa xét CI & cỡ mẫu.
+Dataset1_EarlyStage,Early Stage UCI,Nhóm tuổi,0.0833,40–55 tuổi -> < 40 tuổi,0.6071,40–55 tuổi -> > 55 tuổi,Chỉ là chênh lệch điểm mô tả; không kết luận công bằng/thiên lệch nếu chưa xét CI & cỡ mẫu.
+Dataset2_CDC,CDC BRFSS 2015,Giới tính,0.0038,Nữ (Sex=0) -> Nam (Sex=1),0.0792,Nam (Sex=1) -> Nữ (Sex=0),Chỉ là chênh lệch điểm mô tả; không kết luận công bằng/thiên lệch nếu chưa xét CI & cỡ mẫu.
+Dataset2_CDC,CDC BRFSS 2015,Nhóm tuổi,0.331,18–44 tuổi (1–5) -> ≥ 75 tuổi (12–13),0.5911,≥ 75 tuổi (12–13) -> 18–44 tuổi (1–5),Chỉ là chênh lệch điểm mô tả; không kết luận công bằng/thiên lệch nếu chưa xét CI & cỡ mẫu.

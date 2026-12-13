@@ -1,0 +1,17 @@
+﻿,Age,Gender,Polyuria,Polydipsia,sudden weight loss,weakness,Polyphagia,Genital thrush,visual blurring,Itching,Irritability,delayed healing,partial paresis,muscle stiffness,Alopecia,Obesity,_y,_pred,_prob,_outcome
+0,45,Male,No,No,Yes,Yes,Yes,Yes,No,Yes,No,Yes,No,No,No,No,1,0,0.043904416,FN
+23,54,Male,No,No,No,No,No,Yes,No,Yes,Yes,No,No,Yes,Yes,Yes,1,0,0.14045423,FN
+40,49,Male,No,Yes,No,No,No,No,No,Yes,No,No,Yes,No,No,Yes,0,1,0.47314653,FP
+44,65,Male,Yes,No,No,No,No,No,Yes,Yes,Yes,Yes,No,Yes,Yes,Yes,0,1,0.698115,FP
+59,33,Female,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,1,0.77733314,FP
+60,36,Female,No,No,No,Yes,No,No,No,No,Yes,No,No,No,No,No,0,1,0.8820718,FP
+61,34,Female,No,No,Yes,No,No,No,No,No,No,No,No,No,No,No,0,1,0.8292048,FP
+62,44,Male,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes,Yes,0,1,0.9085956,FP
+63,47,Male,No,No,No,No,No,No,No,No,Yes,No,Yes,No,No,Yes,0,1,0.5495507,FP
+71,33,Female,No,No,No,No,No,No,No,No,No,No,No,No,No,No,0,1,0.77733314,FP
+74,44,Male,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes,Yes,0,1,0.9085956,FP
+75,47,Male,No,No,No,No,No,No,No,No,Yes,No,Yes,No,No,Yes,0,1,0.5495507,FP
+78,44,Male,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes,Yes,0,1,0.9085956,FP
+79,47,Male,No,No,No,No,No,No,No,No,Yes,No,Yes,No,No,Yes,0,1,0.5495507,FP
+97,44,Male,Yes,No,Yes,Yes,No,Yes,No,Yes,No,Yes,No,No,Yes,Yes,0,1,0.9085956,FP
+98,47,Male,No,No,No,No,No,No,No,No,Yes,No,Yes,No,No,Yes,0,1,0.5495507,FP

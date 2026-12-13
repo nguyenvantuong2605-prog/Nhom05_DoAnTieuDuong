@@ -1,0 +1,189 @@
+{
+  "Dataset1_EarlyStage": {
+    "dataset": "Dataset1_EarlyStage",
+    "label": "Early Stage UCI",
+    "saved_model_file": "early_stage_all_models.joblib",
+    "estimator_order": [
+      "lr",
+      "rf",
+      "lgbm"
+    ],
+    "stack_method": "auto",
+    "passthrough": false,
+    "meta_learner": "LogisticRegression(class_weight=balanced, C=1.0)",
+    "formula": "z = b + w_lr * p_lr + w_rf * p_rf + w_lgbm * p_lgbm; P_final = 1 / (1 + exp(-z))",
+    "coefficients": {
+      "lr": 2.655016,
+      "rf": 2.216495,
+      "lgbm": 1.435862
+    },
+    "intercept": -3.371337,
+    "interpretation_warning": "KHÔNG diễn giải hệ số coef_ thành phần trăm đóng góp của từng Base Learner, vì các xác suất đầu vào có tương quan mạnh (đa cộng tuyến / multicollinearity) và hàm liên kết sigmoid là phi tuyến.",
+    "base_prediction_correlation_train": {
+      "lr": {
+        "lr": 1.0,
+        "rf": 0.933,
+        "lgbm": 0.9084
+      },
+      "rf": {
+        "lr": 0.933,
+        "rf": 1.0,
+        "lgbm": 0.9948
+      },
+      "lgbm": {
+        "lr": 0.9084,
+        "rf": 0.9948,
+        "lgbm": 1.0
+      }
+    },
+    "worked_train_example": {
+      "note": "Hồ sơ chỉ dùng để minh họa cơ chế tính toán (nằm trong X_train), KHÔNG phải bằng chứng hiệu năng ngoài mẫu.",
+      "train_pos_index": 47,
+      "original_df_index": 47,
+      "actual_label": 1,
+      "features": {
+        "Age": 59,
+        "Gender": "Female",
+        "Polyuria": "No",
+        "Polydipsia": "No",
+        "sudden weight loss": "No",
+        "weakness": "No",
+        "Polyphagia": "No",
+        "Genital thrush": "No",
+        "visual blurring": "No",
+        "Itching": "No",
+        "Irritability": "No",
+        "delayed healing": "No",
+        "partial paresis": "No",
+        "muscle stiffness": "No",
+        "Alopecia": "No",
+        "Obesity": "No"
+      },
+      "base_trace": [
+        {
+          "base_learner": "lr",
+          "display_name": "Logistic Regression",
+          "base_prob_p": 0.389805,
+          "meta_coef_w": 2.655016,
+          "term_w_times_p": 1.034938
+        },
+        {
+          "base_learner": "rf",
+          "display_name": "Random Forest (d=8)",
+          "base_prob_p": 0.835353,
+          "meta_coef_w": 2.216495,
+          "term_w_times_p": 1.851556
+        },
+        {
+          "base_learner": "lgbm",
+          "display_name": "LightGBM (d=5)",
+          "base_prob_p": 0.961142,
+          "meta_coef_w": 1.435862,
+          "term_w_times_p": 1.380067
+        }
+      ],
+      "intercept": -3.371337,
+      "meta_logit_z": 0.895224,
+      "manual_sigmoid_prob": 0.709967,
+      "sklearn_predict_proba": 0.709967,
+      "abs_diff": 1.11e-16,
+      "predicted_label_at_0.50": 1
+    }
+  },
+  "Dataset2_CDC": {
+    "dataset": "Dataset2_CDC",
+    "label": "CDC BRFSS 2015",
+    "saved_model_file": "cdc_all_models.joblib",
+    "estimator_order": [
+      "lr",
+      "rf",
+      "lgbm"
+    ],
+    "stack_method": "auto",
+    "passthrough": false,
+    "meta_learner": "LogisticRegression(class_weight=balanced, C=1.0)",
+    "formula": "z = b + w_lr * p_lr + w_rf * p_rf + w_lgbm * p_lgbm; P_final = 1 / (1 + exp(-z))",
+    "coefficients": {
+      "lr": 0.926827,
+      "rf": 1.668342,
+      "lgbm": 2.835964
+    },
+    "intercept": -2.769702,
+    "interpretation_warning": "KHÔNG diễn giải hệ số coef_ thành phần trăm đóng góp của từng Base Learner, vì các xác suất đầu vào có tương quan mạnh (đa cộng tuyến / multicollinearity) và hàm liên kết sigmoid là phi tuyến.",
+    "base_prediction_correlation_train": {
+      "lr": {
+        "lr": 1.0,
+        "rf": 0.9607,
+        "lgbm": 0.9678
+      },
+      "rf": {
+        "lr": 0.9607,
+        "rf": 1.0,
+        "lgbm": 0.9742
+      },
+      "lgbm": {
+        "lr": 0.9678,
+        "rf": 0.9742,
+        "lgbm": 1.0
+      }
+    },
+    "worked_train_example": {
+      "note": "Hồ sơ chỉ dùng để minh họa cơ chế tính toán (nằm trong X_train), KHÔNG phải bằng chứng hiệu năng ngoài mẫu.",
+      "train_pos_index": 42683,
+      "original_df_index": 42683,
+      "actual_label": 1,
+      "features": {
+        "BMI": 35,
+        "GenHlth": 3,
+        "MentHlth": 0,
+        "PhysHlth": 0,
+        "Age": 12,
+        "Education": 4,
+        "Income": 5,
+        "HighBP": 1,
+        "HighChol": 0,
+        "CholCheck": 1,
+        "Smoker": 1,
+        "Stroke": 0,
+        "HeartDiseaseorAttack": 0,
+        "PhysActivity": 1,
+        "Fruits": 1,
+        "Veggies": 1,
+        "HvyAlcoholConsump": 1,
+        "AnyHealthcare": 1,
+        "NoDocbcCost": 0,
+        "DiffWalk": 0,
+        "Sex": 0
+      },
+      "base_trace": [
+        {
+          "base_learner": "lr",
+          "display_name": "Logistic Regression",
+          "base_prob_p": 0.544001,
+          "meta_coef_w": 0.926827,
+          "term_w_times_p": 0.504195
+        },
+        {
+          "base_learner": "rf",
+          "display_name": "Random Forest (d=8)",
+          "base_prob_p": 0.636658,
+          "meta_coef_w": 1.668342,
+          "term_w_times_p": 1.062164
+        },
+        {
+          "base_learner": "lgbm",
+          "display_name": "LightGBM (d=5)",
+          "base_prob_p": 0.723112,
+          "meta_coef_w": 2.835964,
+          "term_w_times_p": 2.05072
+        }
+      ],
+      "intercept": -2.769702,
+      "meta_logit_z": 0.847377,
+      "manual_sigmoid_prob": 0.700017,
+      "sklearn_predict_proba": 0.700017,
+      "abs_diff": 1.11e-16,
+      "predicted_label_at_0.50": 1
+    }
+  }
+}

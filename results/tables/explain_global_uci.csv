@@ -1,0 +1,17 @@
+﻿Original_Feature,Transformed_Feature,Label_VI,Mean_Abs_SHAP,SHAP_Direction_Corr,Direction_Note,Perm_AUC_Mean,Perm_AUC_Std,Native_Importance (%)
+Polyuria,cat__Polyuria_Yes,Tiểu nhiều (Polyuria),1.7184,0.984,Tăng điểm nguy cơ (+),0.138,0.0338,33.67
+Polydipsia,cat__Polydipsia_Yes,Khát nước nhiều (Polydipsia),1.1583,0.991,Tăng điểm nguy cơ (+),0.0647,0.0197,24.85
+Gender,cat__Gender_Male,"Giới tính (Nam=1, Nữ=0)",0.8817,-0.906,Giảm điểm nguy cơ (-),0.0579,0.0157,7.4
+Itching,cat__Itching_Yes,Ngứa da kéo dài,0.4578,-0.952,Giảm điểm nguy cơ (-),0.012,0.0057,2.3
+Irritability,cat__Irritability_Yes,Dễ cáu gắt,0.4418,0.905,Tăng điểm nguy cơ (+),0.0104,0.0062,5.73
+Age,num__Age,Tuổi (Age),0.3917,-0.577,Giảm điểm nguy cơ (-),-0.0051,0.0043,1.83
+sudden weight loss,cat__sudden weight loss_Yes,Sụt cân đột ngột,0.2142,0.863,Tăng điểm nguy cơ (+),0.0038,0.0032,8.51
+Alopecia,cat__Alopecia_Yes,Rụng tóc nhiều (Alopecia),0.1652,0.167,Tăng điểm nguy cơ (+),0.0001,0.0035,3.13
+muscle stiffness,cat__muscle stiffness_Yes,Cứng cơ (Muscle stiffness),0.155,-0.96,Giảm điểm nguy cơ (-),0.0016,0.0023,0.85
+partial paresis,cat__partial paresis_Yes,Yếu cơ / liệt nhẹ một phần,0.1536,0.914,Tăng điểm nguy cơ (+),-0.0004,0.0042,2.5
+weakness,cat__weakness_Yes,"Mệt mỏi, suy nhược",0.0945,0.917,Tăng điểm nguy cơ (+),0.0048,0.0017,0.89
+delayed healing,cat__delayed healing_Yes,Vết thương lâu lành,0.0725,-0.763,Giảm điểm nguy cơ (-),0.0005,0.0018,3.48
+Genital thrush,cat__Genital thrush_Yes,Nhiễm nấm sinh dục,0.0676,0.963,Tăng điểm nguy cơ (+),0.0023,0.0014,1.63
+Obesity,cat__Obesity_Yes,Béo phì (Obesity),0.0448,0.973,Tăng điểm nguy cơ (+),-0.0018,0.001,0.99
+visual blurring,cat__visual blurring_Yes,"Mờ mắt, giảm thị lực",0.0433,0.956,Tăng điểm nguy cơ (+),0.0014,0.0005,0.85
+Polyphagia,cat__Polyphagia_Yes,"Ăn nhiều, mau đói (Polyphagia)",0.0132,0.871,Tăng điểm nguy cơ (+),0.0002,0.0003,1.4

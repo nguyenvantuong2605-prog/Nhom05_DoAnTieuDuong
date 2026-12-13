@@ -1,0 +1,234 @@
+{
+  "Dataset1_EarlyStage": {
+    "official_selected_model": "XGBoost (Tuned)",
+    "official_model_file": "early_stage_official_selected.joblib",
+    "selection_basis": "5-fold StratifiedGroupKFold CV strictly on X_train (0% Test set used)",
+    "random_state": 42,
+    "train_rows": 416,
+    "lightgbm_subsample_freq": 1,
+    "train_scale_pos_weight": 0.625,
+    "tuned_hyperparameters": {
+      "Logistic Regression": {
+        "search_type": "grid",
+        "n_candidates": 9,
+        "best_params": {
+          "C": 0.1
+        },
+        "search_best_auc": 0.9717,
+        "search_time_s": 3.88
+      },
+      "Random Forest": {
+        "search_type": "random",
+        "n_candidates": 16,
+        "best_params": {
+          "n_estimators": 200,
+          "min_samples_split": 2,
+          "min_samples_leaf": 2,
+          "max_features": 0.5,
+          "max_depth": 12
+        },
+        "search_best_auc": 0.9756,
+        "search_time_s": 46.7
+      },
+      "XGBoost": {
+        "search_type": "random",
+        "n_candidates": 18,
+        "best_params": {
+          "subsample": 1.0,
+          "reg_lambda": 10.0,
+          "n_estimators": 180,
+          "min_child_weight": 3,
+          "max_depth": 4,
+          "learning_rate": 0.1,
+          "colsample_bytree": 0.85
+        },
+        "search_best_auc": 0.9743,
+        "search_time_s": 18.09
+      },
+      "LightGBM": {
+        "search_type": "random",
+        "n_candidates": 18,
+        "best_params": {
+          "subsample": 1.0,
+          "reg_lambda": 0.0,
+          "num_leaves": 31,
+          "n_estimators": 180,
+          "min_child_samples": 10,
+          "max_depth": 5,
+          "learning_rate": 0.03,
+          "colsample_bytree": 0.7
+        },
+        "search_best_auc": 0.9757,
+        "search_time_s": 22.99
+      }
+    },
+    "weighted_soft_voting_oof_weights": {
+      "wsv_mean_weights": {
+        "LR": 0.0071,
+        "RF": 0.0852,
+        "XGB": 0.3723,
+        "LGBM": 0.5354
+      },
+      "wsv_fold_weights": [
+        [
+          0.0097,
+          0.3232,
+          0.3333,
+          0.3338
+        ],
+        [
+          0.0,
+          0.024,
+          0.756,
+          0.2199
+        ],
+        [
+          0.0,
+          0.022,
+          0.4953,
+          0.4827
+        ],
+        [
+          0.0258,
+          0.0,
+          0.2767,
+          0.6976
+        ],
+        [
+          0.0,
+          0.0568,
+          0.0,
+          0.9432
+        ]
+      ]
+    },
+    "selected_cv5_metrics": {
+      "Accuracy (Mean ± Std)": "0.9326 ± 0.0440",
+      "Precision (Mean ± Std)": "0.9596 ± 0.0612",
+      "Recall (Mean ± Std)": "0.9336 ± 0.0452",
+      "Specificity (Mean ± Std)": "0.9313 ± 0.1092",
+      "F1-Score (Mean ± Std)": "0.9450 ± 0.0355",
+      "ROC-AUC (Mean ± Std)": "0.9750 ± 0.0456",
+      "MCC (Mean ± Std)": "0.8629 ± 0.0910",
+      "Gap Acc (Tr-Va)": 0.0373,
+      "Gap AUC (Tr-Va)": 0.0225,
+      "Screening_Score (CV5)": 0.94378
+    }
+  },
+  "Dataset2_CDC": {
+    "official_selected_model": "XGBoost (Tuned)",
+    "official_model_file": "cdc_official_selected.joblib",
+    "selection_basis": "5-fold StratifiedGroupKFold CV strictly on X_train (0% Test set used)",
+    "random_state": 42,
+    "train_rows": 56552,
+    "lightgbm_subsample_freq": 1,
+    "train_scale_pos_weight": 1.0,
+    "tuned_hyperparameters": {
+      "Logistic Regression": {
+        "search_type": "grid",
+        "n_candidates": 9,
+        "best_params": {
+          "C": 0.1
+        },
+        "search_best_auc": 0.8245,
+        "search_time_s": 16.85
+      },
+      "Random Forest": {
+        "search_type": "random",
+        "n_candidates": 16,
+        "best_params": {
+          "n_estimators": 200,
+          "min_samples_split": 2,
+          "min_samples_leaf": 8,
+          "max_features": "sqrt",
+          "max_depth": 12
+        },
+        "search_best_auc": 0.8281,
+        "search_time_s": 335.99
+      },
+      "XGBoost": {
+        "search_type": "random",
+        "n_candidates": 18,
+        "best_params": {
+          "subsample": 0.85,
+          "reg_lambda": 10.0,
+          "n_estimators": 240,
+          "min_child_weight": 1,
+          "max_depth": 5,
+          "learning_rate": 0.03,
+          "colsample_bytree": 0.7
+        },
+        "search_best_auc": 0.8312,
+        "search_time_s": 59.88
+      },
+      "LightGBM": {
+        "search_type": "random",
+        "n_candidates": 18,
+        "best_params": {
+          "subsample": 0.7,
+          "reg_lambda": 1.0,
+          "num_leaves": 24,
+          "n_estimators": 240,
+          "min_child_samples": 10,
+          "max_depth": 7,
+          "learning_rate": 0.03,
+          "colsample_bytree": 0.7
+        },
+        "search_best_auc": 0.8312,
+        "search_time_s": 53.84
+      }
+    },
+    "weighted_soft_voting_oof_weights": {
+      "wsv_mean_weights": {
+        "LR": 0.0558,
+        "RF": 0.0,
+        "XGB": 0.4491,
+        "LGBM": 0.4951
+      },
+      "wsv_fold_weights": [
+        [
+          0.04,
+          0.0,
+          0.4595,
+          0.5005
+        ],
+        [
+          0.0627,
+          0.0,
+          0.4231,
+          0.5142
+        ],
+        [
+          0.0599,
+          0.0,
+          0.4451,
+          0.495
+        ],
+        [
+          0.0563,
+          0.0,
+          0.471,
+          0.4728
+        ],
+        [
+          0.0603,
+          0.0,
+          0.4467,
+          0.493
+        ]
+      ]
+    },
+    "selected_cv5_metrics": {
+      "Accuracy (Mean ± Std)": "0.7543 ± 0.0062",
+      "Precision (Mean ± Std)": "0.7341 ± 0.0072",
+      "Recall (Mean ± Std)": "0.7976 ± 0.0052",
+      "Specificity (Mean ± Std)": "0.7111 ± 0.0099",
+      "F1-Score (Mean ± Std)": "0.7645 ± 0.0054",
+      "ROC-AUC (Mean ± Std)": "0.8312 ± 0.0064",
+      "MCC (Mean ± Std)": "0.5106 ± 0.0122",
+      "Gap Acc (Tr-Va)": 0.0062,
+      "Gap AUC (Tr-Va)": 0.0087,
+      "Screening_Score (CV5)": 0.7866
+    }
+  }
+}
